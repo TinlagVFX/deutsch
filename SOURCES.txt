@@ -1,0 +1,5 @@
+Словарь (dict.db.pack) составлен по данным Wiktionary (en.wiktionary.org, ru.wiktionary.org),
+выгрузка kaikki.org. Лицензия данных словаря: CC BY-SA 4.0,
+https://creativecommons.org/licenses/by-sa/4.0/ . Данные отобраны, сокращены и дополнены.
+Частотность слов: FrequencyWords (Hermit Dave) по субтитрам OpenSubtitles, лицензия MIT.
+Шрифт Noto Sans: SIL Open Font License 1.1.

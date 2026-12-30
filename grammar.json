@@ -1,0 +1,859 @@
+{
+ "version": 1,
+ "nodes": [
+  {
+   "id": "a1_article_def",
+   "level": "A1",
+   "title": "Артикль: der, die, das",
+   "rule": "Перед предметом в немецком стоит маленькое слово — артикль.\nder — для мужского рода: der Tisch (стол).\ndie — для женского: die Lampe (лампа).\ndas — для среднего: das Buch (книга).\nРод часто не такой, как в русском, поэтому слово учат сразу с артиклем.\nВсе предметы и имена пишутся с большой буквы.",
+   "templates": [
+    {
+     "id": 1011,
+     "title": "Это тот самый предмет",
+     "de": "Das ist {art:def,nom,g=N} {N:noun,nom,sg,thing}",
+     "ru": "вот {art} {N}"
+    },
+    {
+     "id": 1012,
+     "title": "Предмет здесь",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,thing} ist hier",
+     "ru": "{art} {N} здесь"
+    },
+    {
+     "id": 1013,
+     "title": "Человек там",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} ist da",
+     "ru": "{art} {N} там"
+    }
+   ]
+  },
+  {
+   "id": "a1_article_indef",
+   "level": "A1",
+   "title": "Один какой-то: ein, eine",
+   "rule": "Когда говорим о предмете впервые, артикль другой:\nein — для der и das: ein Tisch, ein Buch.\neine — для die: eine Lampe.\nDas ist ein Tisch. — Это (какой-то) стол.\nВо множественном такого артикля нет: Das sind Tische.",
+   "templates": [
+    {
+     "id": 1021,
+     "title": "Это какой-то предмет",
+     "de": "Das ist {art:indef,nom,g=N} {N:noun,nom,sg,thing}",
+     "ru": "это {art} {N}"
+    },
+    {
+     "id": 1022,
+     "title": "Это какой-то человек",
+     "de": "Das ist {art:indef,nom,g=N} {N:noun,nom,sg,anim}",
+     "ru": "это {art} {N}"
+    },
+    {
+     "id": 1023,
+     "title": "Здесь есть место",
+     "de": "Hier ist {art:indef,nom,g=N} {N:noun,nom,sg,place}",
+     "ru": "здесь {art} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_sein",
+   "level": "A1",
+   "title": "Быть: sein",
+   "rule": "По-русски говорим «я дома», а по-немецки нужно слово «есть»:\nich bin, du bist, er / sie / es ist,\nwir sind, ihr seid, sie sind, Sie sind.\nIch bin müde. — Я усталый.\nПрофессию говорят без артикля: Ich bin Lehrer.",
+   "templates": [
+    {
+     "id": 1031,
+     "title": "Я какой",
+     "de": "Ich bin {A:adj,apers}",
+     "ru": "я {A}"
+    },
+    {
+     "id": 1032,
+     "title": "Он какой",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} ist {A:adj,apers,g=N}",
+     "ru": "{art} {N} {A}"
+    },
+    {
+     "id": 1033,
+     "title": "Мы какие",
+     "de": "Wir sind {A:adj,pl,apers}",
+     "ru": "мы {A}"
+    },
+    {
+     "id": 1034,
+     "title": "Кто я по профессии",
+     "de": "Ich bin {N:noun,nom,sg,job}",
+     "ru": "я {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_pronouns",
+   "level": "A1",
+   "title": "Я, ты, он",
+   "rule": "ich — я, du — ты, er — он, sie — она, es — оно,\nwir — мы, ihr — вы (друзьям), sie — они, Sie — Вы (вежливо).\nИх нельзя пропускать: Ich lerne. — Учу.\nsie — и «она», и «они»; смотрите на глагол: sie lernt — она учит, sie lernen — они учат.",
+   "templates": [
+    {
+     "id": 1041,
+     "title": "Я делаю",
+     "de": "{pron:p1,sg} {V:verb,pres,p1,sg,itr}",
+     "ru": "{pron} {V}"
+    },
+    {
+     "id": 1042,
+     "title": "Он делает",
+     "de": "{pron:p3,sg,m} {V:verb,pres,p3,sg,itr}",
+     "ru": "{pron} {V}"
+    },
+    {
+     "id": 1043,
+     "title": "Она делает",
+     "de": "{pron:p3,sg,f} {V:verb,pres,p3,sg,itr}",
+     "ru": "{pron} {V}"
+    },
+    {
+     "id": 1044,
+     "title": "Они делают",
+     "de": "{pron:p3,pl} {V:verb,pres,p3,pl,itr}",
+     "ru": "{pron} {V}"
+    }
+   ]
+  },
+  {
+   "id": "a1_present",
+   "level": "A1",
+   "title": "Настоящее время",
+   "rule": "У глагола меняется конец:\nich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie lernen.\nУ некоторых меняется и середина, но только с du и er:\nich schlafe — er schläft, ich lese — er liest, ich esse — er isst.\nГлагол всегда стоит на втором месте: Heute lerne ich.",
+   "templates": [
+    {
+     "id": 1051,
+     "title": "Я делаю сегодня",
+     "de": "Heute {V:verb,pres,p1,sg,itr} ich",
+     "ru": "сегодня я {V}"
+    },
+    {
+     "id": 1052,
+     "title": "Ты делаешь",
+     "de": "Du {V:verb,pres,p2,sg,itr} viel",
+     "ru": "ты {V} много"
+    },
+    {
+     "id": 1053,
+     "title": "Человек делает",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} {V:verb,pres,p3,sg,itr}",
+     "ru": "{art} {N} {V}"
+    },
+    {
+     "id": 1054,
+     "title": "Мы делаем",
+     "de": "Wir {V:verb,pres,p1,pl,itr} zusammen",
+     "ru": "мы {V} вместе"
+    }
+   ]
+  },
+  {
+   "id": "a1_accusative",
+   "level": "A1",
+   "title": "Вижу кого? что?",
+   "rule": "Когда с предметом что-то делают, меняется только мужской артикль:\nder → den, ein → einen.\nIch sehe den Tisch. Ich kaufe einen Tisch.\ndie, das и eine, ein остаются как были:\nIch sehe die Lampe. Ich kaufe ein Buch.",
+   "templates": [
+    {
+     "id": 1061,
+     "title": "Делаю что-то с предметом",
+     "de": "Ich {V:verb,pres,p1,sg,tr} {art:def,acc,g=N} {N:noun,acc,sg,thing}",
+     "ru": "я {V} {art} {N}"
+    },
+    {
+     "id": 1062,
+     "title": "Ем что-то",
+     "de": "Ich esse {art:indef,acc,g=N} {N:noun,acc,sg,food}",
+     "ru": "я ем {art} {N}"
+    },
+    {
+     "id": 1063,
+     "title": "Вижу человека",
+     "de": "Wir sehen {art:def,acc,g=N} {N:noun,acc,sg,anim}",
+     "ru": "мы видим {art} {N}"
+    },
+    {
+     "id": 1064,
+     "title": "Охотно пью",
+     "de": "Ich trinke gern {N:noun,acc,sg,drink}",
+     "ru": "я охотно пью {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_haben",
+   "level": "A1",
+   "title": "У меня есть: haben",
+   "rule": "По-русски «у меня есть», по-немецки «я имею»:\nich habe, du hast, er hat, wir haben, ihr habt, sie haben.\nПосле haben артикль как в «вижу что?»: Ich habe einen Hund.",
+   "templates": [
+    {
+     "id": 1071,
+     "title": "У меня есть",
+     "de": "Ich habe {art:indef,acc,g=N} {N:noun,acc,sg,thing,rnom}",
+     "ru": "у меня есть {art} {N}"
+    },
+    {
+     "id": 1072,
+     "title": "У него есть животное",
+     "de": "Er hat {art:indef,acc,g=N} {N:noun,acc,sg,animal,rnom}",
+     "ru": "у него есть {art} {N}"
+    },
+    {
+     "id": 1073,
+     "title": "Есть ли у Вас",
+     "de": "Haben Sie {art:indef,acc,g=N} {N:noun,acc,sg,thing,rnom}?",
+     "ru": "у Вас есть {art} {N}?"
+    }
+   ]
+  },
+  {
+   "id": "a1_adjective",
+   "level": "A1",
+   "title": "Предмет какой",
+   "rule": "После ist и sind слово-признак не меняется совсем:\nDer Tisch ist neu. Die Lampe ist neu. Die Bücher sind neu.\nОкончания появляются, только когда признак стоит перед предметом: ein neuer Tisch.\nОб этом есть отдельная тема дальше.",
+   "templates": [
+    {
+     "id": 1081,
+     "title": "Предмет какой",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,thing} ist {A:adj,athing,g=N}",
+     "ru": "{art} {N} {A}"
+    },
+    {
+     "id": 1082,
+     "title": "Предмет очень какой",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,thing} ist sehr {A:adj,athing,g=N}",
+     "ru": "{art} {N} очень {A}"
+    },
+    {
+     "id": 1083,
+     "title": "Предмет не такой",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,thing} ist nicht {A:adj,athing,g=N}",
+     "ru": "{art} {N} не {A}"
+    }
+   ]
+  },
+  {
+   "id": "a1_plural",
+   "level": "A1",
+   "title": "Когда предметов много",
+   "rule": "Артикль для «много» всегда один: die.\nА слово меняется по-разному: der Tisch — die Tische, die Lampe — die Lampen,\ndas Kind — die Kinder, das Auto — die Autos, der Apfel — die Äpfel.\nПравила ненадёжные — учите множественное число вместе со словом.",
+   "templates": [
+    {
+     "id": 1091,
+     "title": "Предметы какие",
+     "de": "{art:def,nom,g=N} {N:noun,nom,pl,thing} sind {A:adj,athing,g=N}",
+     "ru": "{art} {N} {A}"
+    },
+    {
+     "id": 1092,
+     "title": "Где предметы",
+     "de": "Wo sind {art:def,nom,g=N} {N:noun,nom,pl,thing}?",
+     "ru": "где {art} {N}?"
+    },
+    {
+     "id": 1093,
+     "title": "Люди делают",
+     "de": "{art:def,nom,g=N} {N:noun,nom,pl,anim} {V:verb,pres,p3,pl,itr}",
+     "ru": "{art} {N} {V}"
+    }
+   ]
+  },
+  {
+   "id": "a1_negation",
+   "level": "A1",
+   "title": "Не и нет: nicht, kein",
+   "rule": "Не делаю, не такой — nicht: Ich schlafe nicht. Das ist nicht gut.\nНет предмета — kein: Das ist kein Tisch. Ich habe keine Zeit.\nkein меняется как ein: kein Tisch, keine Lampe, kein Buch;\nвижу кого? что? — keinen Tisch.",
+   "templates": [
+    {
+     "id": 1101,
+     "title": "Я не делаю",
+     "de": "Ich {V:verb,pres,p1,sg,itr} nicht",
+     "ru": "я не {V}"
+    },
+    {
+     "id": 1102,
+     "title": "Это не предмет",
+     "de": "Das ist {poss:kein,nom,g=N} {N:noun,nom,sg,thing}",
+     "ru": "это не {N}"
+    },
+    {
+     "id": 1103,
+     "title": "У меня нет",
+     "de": "Ich habe {poss:kein,acc,g=N} {N:noun,acc,sg,thing,rgen}",
+     "ru": "у меня нет {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_questions",
+   "level": "A1",
+   "title": "Вопросы",
+   "rule": "Вопрос с «да» и «нет» начинается с глагола: Lernst du? Ist das neu?\nВопрос со словом: сначала слово, потом глагол.\nwer — кто, was — что, wo — где, wohin — куда, woher — откуда,\nwann — когда, wie — как, warum — почему.\nWo ist das Buch? — Где книга?",
+   "templates": [
+    {
+     "id": 1111,
+     "title": "Где предмет",
+     "de": "Wo ist {art:def,nom,g=N} {N:noun,nom,sg,thing}?",
+     "ru": "где {art} {N}?"
+    },
+    {
+     "id": 1112,
+     "title": "Делаешь ли ты",
+     "de": "{V:verb,pres,p2,sg,itr} du heute?",
+     "ru": "ты {V} сегодня?"
+    },
+    {
+     "id": 1113,
+     "title": "Что ты делаешь",
+     "de": "Was {V:verb,pres,p2,sg,tr} du?",
+     "ru": "что ты {V}?"
+    },
+    {
+     "id": 1114,
+     "title": "Кто этот человек",
+     "de": "Wer ist {art:def,nom,g=N} {N:noun,nom,sg,anim}?",
+     "ru": "кто {art} {N}?"
+    }
+   ]
+  },
+  {
+   "id": "a1_possessive",
+   "level": "A1",
+   "title": "Мой, твой, его",
+   "rule": "mein — мой, dein — твой, sein — его, ihr — её или их,\nunser — наш, euer — ваш, Ihr — Ваш.\nОкончания как у ein: mein Tisch, meine Lampe, mein Buch.\nКогда предметов много — всегда с -e: meine Bücher.",
+   "templates": [
+    {
+     "id": 1121,
+     "title": "Это моё",
+     "de": "Das ist {poss:mein,nom,g=N} {N:noun,nom,sg,thing}",
+     "ru": "это {poss} {N}"
+    },
+    {
+     "id": 1122,
+     "title": "Твой человек какой",
+     "de": "{poss:dein,nom,g=N} {N:noun,nom,sg,anim} ist {A:adj,apers,g=N}",
+     "ru": "{poss} {N} {A}"
+    },
+    {
+     "id": 1123,
+     "title": "Это его предмет",
+     "de": "Das ist {poss:sein,nom,g=N} {N:noun,nom,sg,thing}",
+     "ru": "это {poss} {N}"
+    },
+    {
+     "id": 1124,
+     "title": "Это наши предметы",
+     "de": "Das sind {poss:unser,nom,g=N} {N:noun,nom,pl,thing}",
+     "ru": "это {poss} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_place",
+   "level": "A1",
+   "title": "Где и куда: in",
+   "rule": "Где? — артикль меняется: der и das → dem, die → der.\nin + dem = im: Ich bin im Park. Ich bin in der Schule.\nКуда? — как в «вижу что?»: der → den, die, das.\nin + das = ins: Ich gehe in den Park, in die Schule, ins Kino.",
+   "templates": [
+    {
+     "id": 1131,
+     "title": "Я где",
+     "de": "Ich bin in {art:def,dat,g=N} {N:noun,dat,sg,place,rprep}",
+     "ru": "я в {art} {N}"
+    },
+    {
+     "id": 1132,
+     "title": "Человек где",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} ist in {art2:def,dat,g=M} {M:noun,dat,sg,place,rprep}",
+     "ru": "{art} {N} в {art2} {M}"
+    },
+    {
+     "id": 1133,
+     "title": "Я иду куда",
+     "de": "Ich gehe in {art:def,acc,g=N} {N:noun,acc,sg,place}",
+     "ru": "я иду в {art} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_prepositions",
+   "level": "A1",
+   "title": "С кем, для кого, к кому",
+   "rule": "mit — с, zu — к, von — от, bei — у, aus — из:\nпосле них der и das → dem, die → der.\nmit meinem Bruder, zu der (= zur) Ärztin, zu dem (= zum) Arzt.\nfür — для, ohne — без: после них как в «вижу кого?»:\nfür meinen Bruder, ohne meine Schwester.",
+   "templates": [
+    {
+     "id": 1141,
+     "title": "Говорю с кем",
+     "de": "Ich spreche mit {poss:mein,dat,g=N} {N:noun,dat,sg,anim,rins}",
+     "ru": "я говорю с {poss} {N}"
+    },
+    {
+     "id": 1142,
+     "title": "Это для кого",
+     "de": "Das ist für {poss:mein,acc,g=N} {N:noun,acc,sg,anim,rgen}",
+     "ru": "это для {poss} {N}"
+    },
+    {
+     "id": 1143,
+     "title": "Иду к кому",
+     "de": "Ich gehe zu {art:def,dat,g=N} {N:noun,dat,sg,anim}",
+     "ru": "я иду к {art} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_numbers",
+   "level": "A1",
+   "title": "Числа и счёт",
+   "rule": "zwei — 2, drei — 3, vier — 4, fünf — 5, sechs — 6,\nsieben — 7, acht — 8, neun — 9, zehn — 10.\nПосле числа предмет стоит во множественном: zwei Bücher, fünf Äpfel.\nЧисла не меняются. Только «один» — это ein, eine.\nВ больших числах сначала единицы: 21 — einundzwanzig.",
+   "templates": [
+    {
+     "id": 1151,
+     "title": "У меня два",
+     "de": "Ich habe {num:2,g=N} {N:noun,acc,pl,count}",
+     "ru": "у меня {num} {N}"
+    },
+    {
+     "id": 1152,
+     "title": "Покупаю три",
+     "de": "Ich kaufe {num:3} {N:noun,acc,pl,count}",
+     "ru": "я покупаю {num} {N}"
+    },
+    {
+     "id": 1153,
+     "title": "Здесь пять",
+     "de": "Hier sind {num:5} {N:noun,nom,pl,count}",
+     "ru": "здесь {num} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a1_modals",
+   "level": "A1",
+   "title": "Могу, должен, хочу",
+   "rule": "können — мочь: ich kann, du kannst, er kann, wir können.\nmüssen — быть должным: ich muss, du musst, er muss, wir müssen.\nwollen — хотеть: ich will, du willst, er will, wir wollen.\nmöchten — хотел бы (вежливо): ich möchte.\nВторой глагол уходит в самый конец и не меняется:\nIch muss heute arbeiten.",
+   "templates": [
+    {
+     "id": 1161,
+     "title": "Я могу",
+     "de": "Ich kann {V:verb,inf,itr}",
+     "ru": "я могу {V}"
+    },
+    {
+     "id": 1162,
+     "title": "Я должен сегодня",
+     "de": "Ich muss heute {V:verb,inf,itr}",
+     "ru": "я должен сегодня {V}"
+    },
+    {
+     "id": 1163,
+     "title": "Мы хотим",
+     "de": "Wir wollen {V:verb,inf,itr}",
+     "ru": "мы хотим {V}"
+    },
+    {
+     "id": 1164,
+     "title": "Хотите ли Вы",
+     "de": "Möchten Sie {V:verb,inf,itr}?",
+     "ru": "Вы хотели бы {V}?"
+    }
+   ]
+  },
+  {
+   "id": "a1_separable",
+   "level": "A1",
+   "title": "Глаголы, которые делятся",
+   "rule": "У многих глаголов есть приставка, которая отрывается и встаёт в конец:\naufstehen — вставать: Ich stehe um sieben auf.\nanrufen — звонить: Ich rufe dich heute an.\nПосле «могу», «должен» глагол снова целый:\nIch muss heute aufstehen.",
+   "templates": [
+    {
+     "id": 1171,
+     "title": "Я сегодня",
+     "de": "Ich {V:verb,pres,p1,sg,sep} heute {pfx:g=V}",
+     "ru": "я сегодня {V}"
+    },
+    {
+     "id": 1172,
+     "title": "Он сейчас",
+     "de": "Er {V:verb,pres,p3,sg,sep} jetzt {pfx:g=V}",
+     "ru": "он сейчас {V}"
+    },
+    {
+     "id": 1173,
+     "title": "Я должен сейчас",
+     "de": "Ich muss jetzt {V:verb,inf,sep}",
+     "ru": "я должен сейчас {V}"
+    }
+   ]
+  },
+  {
+   "id": "a1_perfect",
+   "level": "A1",
+   "title": "Прошедшее: сделал",
+   "rule": "О прошлом говорят двумя словами: haben + форма на ge-…-t или ge-…-en.\nIch habe gelernt. — Я учил. Ich habe geschlafen. — Я спал.\nС глаголами движения вместо haben берут sein:\nIch bin gegangen. — Я шёл. Er ist gekommen. — Он пришёл.\nВторая часть стоит в самом конце: Ich habe gestern gearbeitet.",
+   "templates": [
+    {
+     "id": 1181,
+     "title": "Вчера я",
+     "de": "Ich {aux:p1,sg,g=V} gestern {V:verb,part,p1,sg,perf}",
+     "ru": "вчера я {V}"
+    },
+    {
+     "id": 1182,
+     "title": "Он сделал",
+     "de": "Er {aux:p3,sg,g=V} {V:verb,part,sg,perf}",
+     "ru": "он {V}"
+    },
+    {
+     "id": 1183,
+     "title": "Мы сделали",
+     "de": "Wir {aux:p1,pl,g=V} gestern {V:verb,part,pl,perf}",
+     "ru": "вчера мы {V}"
+    }
+   ]
+  },
+  {
+   "id": "a2_perfect",
+   "level": "A2",
+   "title": "Прошедшее: вопросы и приставки",
+   "rule": "В вопросе вперёд выходит haben или sein: Hast du gut geschlafen?\nУ глаголов с отрывной приставкой ge- встаёт внутрь:\naufstehen — aufgestanden, einkaufen — eingekauft.\nБез ge-: глаголы на be-, ver-, er- (verstanden) и на -ieren (telefoniert).",
+   "templates": [
+    {
+     "id": 2011,
+     "title": "Человек сделал",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} hat viel {V:verb,part,p3,sg,perfh,g=N}",
+     "ru": "{art} {N} много {V}"
+    },
+    {
+     "id": 2012,
+     "title": "Ты вчера",
+     "de": "{aux:p2,sg,g=V} du gestern {V:verb,part,sg,perf}?",
+     "ru": "ты вчера {V}?"
+    },
+    {
+     "id": 2013,
+     "title": "Я сегодня (с приставкой)",
+     "de": "Ich {aux:p1,sg,g=V} heute {V:verb,part,sg,sep}",
+     "ru": "я сегодня {V}"
+    }
+   ]
+  },
+  {
+   "id": "a2_preterite",
+   "level": "A2",
+   "title": "Прошедшее в рассказе",
+   "rule": "В книгах и рассказах прошедшее — одно слово:\nmachen — machte, arbeiten — arbeitete.\nЧастые глаголы меняют середину: gehen — ging, kommen — kam, sehen — sah.\nВ разговоре так говорят «был» и «имел»: ich war, ich hatte.",
+   "templates": [
+    {
+     "id": 2021,
+     "title": "Вчера человек",
+     "de": "Gestern {V:verb,pret,p3,sg,perf,g=N} {art:def,nom,g=N} {N:noun,nom,sg,anim}",
+     "ru": "вчера {V} {art} {N}"
+    },
+    {
+     "id": 2022,
+     "title": "Я был где",
+     "de": "Ich war gestern in {art:def,dat,g=N} {N:noun,dat,sg,place,rprep}",
+     "ru": "вчера я был в {art} {N}"
+    },
+    {
+     "id": 2023,
+     "title": "Они делали",
+     "de": "Sie {V:verb,pret,p3,pl,perf} zusammen",
+     "ru": "они {V} вместе"
+    }
+   ]
+  },
+  {
+   "id": "a2_modal_past",
+   "level": "A2",
+   "title": "Мог, должен был, хотел",
+   "rule": "Прошедшее у «могу» и «должен» — одно слово на -te, без двух точек над буквой:\nich konnte — я мог, ich musste — я должен был,\nich wollte — я хотел, ich durfte — мне можно было.\nВторой глагол по-прежнему в конце.",
+   "templates": [
+    {
+     "id": 2031,
+     "title": "Я хотел",
+     "de": "Ich wollte gestern {V:verb,inf,itr}",
+     "ru": "вчера я хотел {V}"
+    },
+    {
+     "id": 2032,
+     "title": "Я должен был",
+     "de": "Ich musste gestern {V:verb,inf,itr}",
+     "ru": "вчера я должен был {V}"
+    },
+    {
+     "id": 2033,
+     "title": "Мы не могли",
+     "de": "Wir konnten nicht {V:verb,inf,itr}",
+     "ru": "мы не могли {V}"
+    }
+   ]
+  },
+  {
+   "id": "a2_dative",
+   "level": "A2",
+   "title": "Кому: dem, der",
+   "rule": "Кому? — der и das → dem, die → der, ein → einem, eine → einer.\nIch gebe dem Kind einen Ball. — Я даю ребёнку мяч.\nНекоторые глаголы всегда требуют «кому»:\nhelfen — помогать, danken — благодарить, gefallen — нравиться.\nDas Buch gefällt mir. — Книга мне нравится.",
+   "templates": [
+    {
+     "id": 2041,
+     "title": "Помогаю кому",
+     "de": "Ich helfe {art:def,dat,g=N} {N:noun,dat,sg,anim}",
+     "ru": "я помогаю {art} {N}"
+    },
+    {
+     "id": 2042,
+     "title": "Даю кому что",
+     "de": "Ich gebe {poss:mein,dat,g=N} {N:noun,dat,sg,anim} {art:indef,acc,g=M} {M:noun,acc,sg,small}",
+     "ru": "я даю {poss} {N} {art} {M}"
+    },
+    {
+     "id": 2043,
+     "title": "Мне нравится",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,thing} gefällt {pron:dat,p1,sg}",
+     "ru": "{pron} нравится {art} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a2_pronoun_object",
+   "level": "A2",
+   "title": "Меня, тебя, его; мне, тебе, ему",
+   "rule": "Кого?  mich, dich, ihn, sie, es, uns, euch, sie, Sie.\nКому?  mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen.\nIch sehe dich. — Я вижу тебя. Ich helfe dir. — Я помогаю тебе.\nПосле mit, zu, von — «кому»: mit mir. После für, ohne — «кого»: für mich.",
+   "templates": [
+    {
+     "id": 2051,
+     "title": "Вижу его",
+     "de": "Ich {V:verb,pres,p1,sg,tr} {pron:acc,p3,sg,m}",
+     "ru": "я {V} {pron}"
+    },
+    {
+     "id": 2052,
+     "title": "Человек видит тебя",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} sieht {pron:acc,p2,sg}",
+     "ru": "{art} {N} видит {pron}"
+    },
+    {
+     "id": 2053,
+     "title": "Помогает ей",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} hilft {pron:dat,p3,sg,f}",
+     "ru": "{art} {N} помогает {pron}"
+    },
+    {
+     "id": 2054,
+     "title": "Показываю им",
+     "de": "Ich zeige {pron:dat,p3,pl} {art:def,acc,g=N} {N:noun,acc,sg,thing}",
+     "ru": "я показываю {pron} {art} {N}"
+    }
+   ]
+  },
+  {
+   "id": "a2_future",
+   "level": "A2",
+   "title": "Будущее: werden",
+   "rule": "О завтра часто говорят в настоящем: Morgen arbeite ich.\nЕсли нужно подчеркнуть «буду» — werden и глагол в конце:\nich werde, du wirst, er wird, wir werden, ihr werdet, sie werden.\nIch werde morgen arbeiten. — Завтра я буду работать.",
+   "templates": [
+    {
+     "id": 2061,
+     "title": "Завтра я буду",
+     "de": "Ich werde morgen {V:verb,inf,itr}",
+     "ru": "завтра я буду {V}"
+    },
+    {
+     "id": 2062,
+     "title": "Человек будет",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} wird morgen {V:verb,inf,itr}",
+     "ru": "{art} {N} завтра будет {V}"
+    },
+    {
+     "id": 2063,
+     "title": "Будешь ли ты",
+     "de": "Wirst du morgen {V:verb,inf,itr}?",
+     "ru": "ты завтра будешь {V}?"
+    }
+   ]
+  },
+  {
+   "id": "a2_adjective_endings",
+   "level": "A2",
+   "title": "Новый стол, новая лампа",
+   "rule": "Перед предметом у признака появляется окончание.\nПосле der, die, das — почти всегда -e: der neue Tisch, die neue Lampe, das neue Buch.\nПосле ein признак сам показывает род:\nein neuer Tisch, eine neue Lampe, ein neues Buch.\nВижу что? — den neuen Tisch, einen neuen Tisch; остальное не меняется.\nВо множественном после die — -en: die neuen Bücher.",
+   "templates": [
+    {
+     "id": 2071,
+     "title": "Этот какой предмет",
+     "de": "{art:def,nom,g=N} {A:adj,wk,nom,athing,g=N} {N:noun,nom,sg,thing} ist hier",
+     "ru": "{art} {A} {N} здесь"
+    },
+    {
+     "id": 2072,
+     "title": "Это какой-то предмет",
+     "de": "Das ist {art:indef,nom,g=N} {A:adj,mx,nom,athing,g=N} {N:noun,nom,sg,thing}",
+     "ru": "это {art} {A} {N}"
+    },
+    {
+     "id": 2073,
+     "title": "Покупаю какой предмет",
+     "de": "Ich kaufe {art:indef,acc,g=N} {A:adj,mx,acc,athing,g=N} {N:noun,acc,sg,thing}",
+     "ru": "я покупаю {art} {A} {N}"
+    },
+    {
+     "id": 2074,
+     "title": "Где какие предметы",
+     "de": "Wo sind {art:def,nom,g=N} {A:adj,wk,nom,athing,g=N} {N:noun,nom,pl,thing}?",
+     "ru": "где {art} {A} {N}?"
+    }
+   ]
+  },
+  {
+   "id": "a2_comparison",
+   "level": "A2",
+   "title": "Больше, самый большой",
+   "rule": "Больше: + er, часто с двумя точками: klein — kleiner, alt — älter, groß — größer.\nЧем — als: Er ist älter als ich.\nСамый — am …sten: am kleinsten, am ältesten, am größten.\nНе по правилу: gut — besser — am besten, viel — mehr — am meisten,\ngern — lieber — am liebsten.",
+   "templates": [
+    {
+     "id": 2081,
+     "title": "Один больше другого",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} ist {A:adj,cmp,comp,g=N} als {art2:def,nom,g=M} {M:noun,nom,sg,anim}",
+     "ru": "{art} {N} более {A}, чем {art2} {M}"
+    },
+    {
+     "id": 2082,
+     "title": "Самый какой",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,anim} ist am {A:adj,sup,comp,g=N}",
+     "ru": "{art} {N} самый {A}"
+    }
+   ]
+  },
+  {
+   "id": "a2_conjunctions",
+   "level": "A2",
+   "title": "И, но, потому что",
+   "rule": "und — и, aber — но, oder — или, denn — так как:\nпосле них порядок обычный: …, denn ich bin müde.\nweil — потому что, dass — что, wenn — если, когда:\nпосле них глагол уходит в самый конец: …, weil ich müde bin.\nПеред ними всегда запятая.",
+   "templates": [
+    {
+     "id": 2091,
+     "title": "Я делаю, а он нет",
+     "de": "Ich {V:verb,pres,p1,sg,itr}, aber {art:def,nom,g=N} {N:noun,nom,sg,anim} {W:verb,pres,p3,sg,itr}",
+     "ru": "я {V}, но {art} {N} {W}"
+    },
+    {
+     "id": 2092,
+     "title": "Остаюсь, потому что",
+     "de": "Ich bleibe zu Hause, weil ich {A:adj,apers} bin",
+     "ru": "я остаюсь дома, потому что я {A}"
+    },
+    {
+     "id": 2093,
+     "title": "Знаю, что",
+     "de": "Ich weiß, dass {art:def,nom,g=N} {N:noun,nom,sg,anim} {V:verb,pres,p3,sg,itr}",
+     "ru": "я знаю, что {art} {N} {V}"
+    },
+    {
+     "id": 2094,
+     "title": "Когда человек делает",
+     "de": "Wenn {art:def,nom,g=N} {N:noun,nom,sg,anim} {V:verb,pres,p3,sg,itr}, bin ich froh",
+     "ru": "когда {art} {N} {V}, я рад"
+    }
+   ]
+  },
+  {
+   "id": "a2_imperative",
+   "level": "A2",
+   "title": "Просьба и приказ",
+   "rule": "Другу — глагол без -st: Komm! Lern! Schlaf gut!\ne → i остаётся: Lies! Iss! Nimm!\nНескольким друзьям — как с ihr: Kommt! Lernt!\nВежливо — глагол и Sie: Kommen Sie, bitte!\nС bitte — «пожалуйста» — просьба звучит мягче.",
+   "templates": [
+    {
+     "id": 2101,
+     "title": "Просьба другу",
+     "de": "{V:verb,imp,p2,sg,itr} bitte!",
+     "ru": "{V} пожалуйста!"
+    },
+    {
+     "id": 2102,
+     "title": "Просьба друзьям",
+     "de": "{V:verb,imp,p2,pl,itr} bitte!",
+     "ru": "{V} пожалуйста!"
+    },
+    {
+     "id": 2103,
+     "title": "Вежливая просьба",
+     "de": "{V:verb,inf,pl,rimp,itr} Sie bitte!",
+     "ru": "{V} пожалуйста!"
+    }
+   ]
+  },
+  {
+   "id": "a2_zu",
+   "level": "A2",
+   "title": "Глагол с zu",
+   "rule": "Когда два глагола стоят рядом, перед вторым нужно zu:\nIch versuche zu schlafen. — Я пытаюсь спать.\nEs ist wichtig, viel zu lesen. — Важно много читать.\nБез zu — только после können, müssen, wollen, sollen, dürfen и möchten.\nВ глаголах с приставкой zu прячется внутрь: aufzustehen.",
+   "templates": [
+    {
+     "id": 2111,
+     "title": "Пытаюсь",
+     "de": "Ich versuche zu {V:verb,inf,itr}",
+     "ru": "я пытаюсь {V}"
+    },
+    {
+     "id": 2112,
+     "title": "Важно",
+     "de": "Es ist wichtig, heute zu {V:verb,inf,itr}",
+     "ru": "важно сегодня {V}"
+    },
+    {
+     "id": 2113,
+     "title": "Пора (с приставкой)",
+     "de": "Es ist Zeit {V:verb,zu,sep}",
+     "ru": "время {V}"
+    }
+   ]
+  },
+  {
+   "id": "a2_genitive",
+   "level": "A2",
+   "title": "Чей: von и des",
+   "rule": "В разговоре — von и артикль как в «кому»:\ndas Buch von meinem Bruder — книга моего брата.\nНа письме — des для der и das, der для die:\ndas Auto des Mannes, die Tasche der Frau.\nК словам мужского и среднего рода добавляется -s или -es.",
+   "templates": [
+    {
+     "id": 2121,
+     "title": "Предмет моего человека",
+     "de": "Das ist {art:def,nom,g=N} {N:noun,nom,sg,thing} von {poss:mein,dat,g=M} {M:noun,dat,sg,anim,rgen}",
+     "ru": "вот {art} {N} {poss} {M}"
+    },
+    {
+     "id": 2122,
+     "title": "Предмет этого человека",
+     "de": "Das ist {art:def,nom,g=N} {N:noun,nom,sg,thing} {art2:def,gen,g=M} {M:noun,gen,sg,anim}",
+     "ru": "вот {art} {N} {art2} {M}"
+    }
+   ]
+  },
+  {
+   "id": "a2_where_to",
+   "level": "A2",
+   "title": "Лежит на столе, кладу на стол",
+   "rule": "После auf, in, an, unter, über, vor, hinter, neben, zwischen\nартикль зависит от вопроса.\nГде? — dem, der: Das Buch liegt auf dem Tisch.\nКуда? — den, die, das: Ich lege das Buch auf den Tisch.",
+   "templates": [
+    {
+     "id": 2131,
+     "title": "Лежит где",
+     "de": "{art:def,nom,g=N} {N:noun,nom,sg,small} liegt auf {art2:def,dat,g=M} {M:noun,dat,sg,furn,rprep}",
+     "ru": "{art} {N} лежит на {art2} {M}"
+    },
+    {
+     "id": 2132,
+     "title": "Кладу куда",
+     "de": "Ich lege {art:def,acc,g=N} {N:noun,acc,sg,small} auf {art2:def,acc,g=M} {M:noun,acc,sg,furn}",
+     "ru": "я кладу {art} {N} на {art2} {M}"
+    },
+    {
+     "id": 2133,
+     "title": "Стоит рядом",
+     "de": "{poss:mein,nom,g=N} {N:noun,nom,sg,furn} steht neben {art2:def,dat,g=M} {M:noun,dat,sg,furn,rins}",
+     "ru": "{poss} {N} стоит рядом с {art2} {M}"
+    }
+   ]
+  }
+ ]
+}
